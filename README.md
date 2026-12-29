@@ -42,3 +42,7 @@ This work is company-owned, so there is no public code.
 | Dashboards | Tableau, Metabase, Power BI |
 | Data and ML engineering | dbt, BigQuery, Streamlit, pytest, Git |
 | Learning now | MLOps, deep learning, generative AI |
+
+## Contact
+
+Connect with me on [LinkedIn](https://www.linkedin.com/in/aryo-wicaksono-profile/).
